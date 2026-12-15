@@ -13,7 +13,7 @@
         <mxCell id="JxlU6LdROFGInO8b1kzl-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="JxlU6LdROFGInO8b1kzl-4" source="JxlU6LdROFGInO8b1kzl-6" target="JxlU6LdROFGInO8b1kzl-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="JxlU6LdROFGInO8b1kzl-6" value="按键扫描&#xa;keyscan()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
+        <mxCell id="JxlU6LdROFGInO8b1kzl-6" value="按键扫描&#xa;keyscan()" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="300" y="44.57" width="159.46" height="125.43" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
@@ -36,13 +36,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-1" value="定时器中断（与主循环并行）" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;align=center;fontSize=22;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="210" y="270" width="660" height="220" as="geometry" />
+          <mxGeometry x="190" y="270" width="730" height="220" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-2" value="TIM2：50 μs 更新一次&#xa;计数 0~200，与 PWM_Val 比较&#xa;PB8 输出软件 PWM" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
-          <mxGeometry x="31.42857142857143" y="61.29999999999998" width="279.6095238095238" height="118.69999999999997" as="geometry" />
+          <mxGeometry x="34.76190476190476" y="61.29999999999998" width="309.2650793650793" height="118.69999999999997" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-3" value="TIM3：50 ms 更新一次&#xa;约 1 s 读取 SR501（PB6）&#xa;高电平：miao=10；低电平：递减" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
-          <mxGeometry x="335.23809523809524" y="61.29999999999998" width="282.8571428571429" height="118.69999999999997" as="geometry" />
+          <mxGeometry x="370.7936507936507" y="61.29999999999998" width="312.85714285714283" height="118.69999999999997" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
