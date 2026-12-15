@@ -14,13 +14,13 @@
           <mxGeometry x="240.54" y="80" width="159.46" height="120.4" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="441.45" y="80" width="178.55" height="120.4" as="geometry" />
+          <mxGeometry x="550" y="44.57" width="178.55" height="120.4" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-8" value="档位输出&#xa;LedGearHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="710" y="80" width="140.99" height="124.97" as="geometry" />
+          <mxGeometry x="810" y="40" width="140.99" height="124.97" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-9" value="延时 10 ms" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="940.5483071841454" y="267.0777777777778" width="124.32535094962842" height="152.17222222222222" as="geometry" />
+          <mxGeometry x="909.9983071841455" y="279.9977777777778" width="124.32535094962842" height="152.17222222222222" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-10" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="JxlU6LdROFGInO8b1kzl-4" source="JxlU6LdROFGInO8b1kzl-5" target="JxlU6LdROFGInO8b1kzl-6">
           <mxGeometry relative="1" as="geometry">
