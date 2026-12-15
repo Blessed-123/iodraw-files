@@ -7,7 +7,7 @@
         <mxCell id="JxlU6LdROFGInO8b1kzl-4" value="" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="460" y="370" width="1091" height="559" as="geometry" />
         </mxCell>
-        <mxCell id="JxlU6LdROFGInO8b1kzl-5" value="上电初始化&#xa;GPIO / ADC / TIM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
+        <mxCell id="JxlU6LdROFGInO8b1kzl-5" value="上电初始化&#xa;GPIO / ADC / TIM" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="50" y="44.57" width="178.56" height="125.43" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="JxlU6LdROFGInO8b1kzl-4" source="JxlU6LdROFGInO8b1kzl-6" target="JxlU6LdROFGInO8b1kzl-7">
@@ -16,7 +16,7 @@
         <mxCell id="JxlU6LdROFGInO8b1kzl-6" value="按键扫描&#xa;keyscan()" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="300" y="44.57" width="159.46" height="125.43" as="geometry" />
         </mxCell>
-        <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
+        <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="550" y="44.57" width="178.55" height="125.43" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-8" value="档位输出&#xa;LedGearHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
