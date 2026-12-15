@@ -8,7 +8,7 @@
           <mxGeometry x="460" y="370" width="1091" height="559" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-5" value="上电初始化&#xa;GPIO / ADC / TIM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="50" y="44.57" width="178.56" height="120.4" as="geometry" />
+          <mxGeometry x="50" y="44.57" width="178.56" height="125.43" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="JxlU6LdROFGInO8b1kzl-4" source="JxlU6LdROFGInO8b1kzl-6" target="JxlU6LdROFGInO8b1kzl-7">
           <mxGeometry relative="1" as="geometry" />
@@ -39,10 +39,10 @@
           <mxGeometry x="660" y="630" width="630" height="220" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-2" value="TIM2：50 μs 更新一次&#xa;计数 0~200，与 PWM_Val 比较&#xa;PB8 输出软件 PWM" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
-          <mxGeometry x="30" y="61.3" width="266.9" height="118.7" as="geometry" />
+          <mxGeometry x="30" y="61.29999999999998" width="266.9" height="118.69999999999997" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-3" value="TIM3：50 ms 更新一次&#xa;约 1 s 读取 SR501（PB6）&#xa;高电平：miao=10；低电平：递减" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
-          <mxGeometry x="320" y="61.3" width="270" height="118.7" as="geometry" />
+          <mxGeometry x="320" y="61.29999999999998" width="270" height="118.69999999999997" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
