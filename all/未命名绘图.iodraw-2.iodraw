@@ -23,7 +23,7 @@
           <mxGeometry x="810" y="50" width="190" height="114.97" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-9" value="延时 10 ms" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="820.99" y="189" width="130" height="50" as="geometry" />
+          <mxGeometry x="840" y="189.5" width="130" height="50" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-10" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="JxlU6LdROFGInO8b1kzl-4" source="JxlU6LdROFGInO8b1kzl-5" target="JxlU6LdROFGInO8b1kzl-6">
           <mxGeometry relative="1" as="geometry">
