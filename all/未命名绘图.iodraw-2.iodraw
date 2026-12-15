@@ -8,10 +8,10 @@
           <mxGeometry x="460" y="259" width="1091" height="650" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-5" value="上电初始化&#xa;GPIO / ADC / TIM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="41.441783649876136" y="128.70217209690892" width="165.76713459950454" height="238.33333333333334" as="geometry" />
+          <mxGeometry x="41.44" y="128.7" width="178.56" height="151.3" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-6" value="按键扫描&#xa;keyscan()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="240.54252683732452" y="128.70217209690892" width="115.31626754748142" height="238.33333333333334" as="geometry" />
+          <mxGeometry x="240.54" y="128.7" width="159.46" height="151.3" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="441.44508670520236" y="119.99849206349205" width="183.7853014037985" height="238.33333333333334" as="geometry" />
