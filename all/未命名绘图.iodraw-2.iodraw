@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="JxlU6LdROFGInO8b1kzl-4" value="主循环" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="370" y="150" width="1211" height="420" as="geometry" />
+          <mxGeometry x="380" y="160" width="1211" height="420" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-5" value="上电初始化&#xa;GPIO / ADC / TIM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="46" y="83.16140350877193" width="184" height="154" as="geometry" />
