@@ -14,7 +14,7 @@
           <mxGeometry x="240.54" y="128.7" width="159.46" height="151.3" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-7" value="采集光照与自动判定&#xa;AutoHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
-          <mxGeometry x="441.44508670520236" y="119.99849206349205" width="183.7853014037985" height="238.33333333333334" as="geometry" />
+          <mxGeometry x="441.45" y="140" width="178.55" height="140" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-8" value="档位输出&#xa;LedGearHandle()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-4">
           <mxGeometry x="709.0148637489677" y="155.27777777777777" width="163.96531791907515" height="238.33333333333334" as="geometry" />
