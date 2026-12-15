@@ -7,10 +7,10 @@
         <mxCell id="JxlU6LdROFGInO8b1kzl-1" value="定时器中断（与主循环并行）" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;align=center;fontSize=22;" vertex="1" parent="1">
           <mxGeometry x="660" y="630" width="630" height="220" as="geometry" />
         </mxCell>
-        <mxCell id="JxlU6LdROFGInO8b1kzl-2" value="TIM2：50 μs 更新一次&#xa;计数 0~200，与 PWM_Val 比较&#xa;PB8 输出软件 PWM" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
+        <mxCell id="JxlU6LdROFGInO8b1kzl-2" value="TIM2：50 μs 更新一次&#xa;计数 0~200，与 PWM_Val 比较&#xa;PB8 输出软件 PWM" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
           <mxGeometry x="80" y="61.3" width="216.9" height="118.7" as="geometry" />
         </mxCell>
-        <mxCell id="JxlU6LdROFGInO8b1kzl-3" value="TIM3：50 ms 更新一次&#xa;约 1 s 读取 SR501（PB6）&#xa;高电平：miao=10；低电平：递减" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
+        <mxCell id="JxlU6LdROFGInO8b1kzl-3" value="TIM3：50 ms 更新一次&#xa;约 1 s 读取 SR501（PB6）&#xa;高电平：miao=10；低电平：递减" style="whiteSpace=wrap;strokeWidth=2;fontSize=18;" vertex="1" parent="JxlU6LdROFGInO8b1kzl-1">
           <mxGeometry x="325.86" y="61.3" width="254.14" height="118.7" as="geometry" />
         </mxCell>
         <mxCell id="JxlU6LdROFGInO8b1kzl-4" value="主循环" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
